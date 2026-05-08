@@ -1,0 +1,17 @@
+{
+  "name": "openagentry-demo",
+  "version": "1.0.0",
+  "description": "Smoke test for published @openagentry/* packages — proves end-to-end usability from npm",
+  "type": "module",
+  "scripts": {
+    "demo": "node demo.mjs",
+    "doctor": "agentry doctor"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "@openagentry/adapter-llm-cli": "^0.1.0-alpha.0",
+    "@openagentry/adapter-wiki-fs": "^0.1.0-alpha.0",
+    "@openagentry/cli": "^0.1.0-alpha.1",
+    "@openagentry/core": "^0.1.0-alpha.2"
+  }
+}

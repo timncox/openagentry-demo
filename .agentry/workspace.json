@@ -1,0 +1,7 @@
+{
+  "plugins": [
+    "@openagentry/adapter-llm-cli",
+    "@openagentry/adapter-wiki-fs"
+  ],
+  "defaultEnv": "dev"
+}
