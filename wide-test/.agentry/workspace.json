@@ -1,0 +1,18 @@
+{
+  "plugins": [
+    "@openagentry/adapter-auth-nextauth",
+    "@openagentry/adapter-db-neon",
+    "@openagentry/adapter-domain-namecheap",
+    "@openagentry/adapter-email-resend",
+    "@openagentry/adapter-host-cloudflare",
+    "@openagentry/adapter-host-vercel",
+    "@openagentry/adapter-llm-aigateway",
+    "@openagentry/adapter-llm-cli",
+    "@openagentry/adapter-llm-openrouter",
+    "@openagentry/adapter-repo-github",
+    "@openagentry/adapter-storage-r2",
+    "@openagentry/adapter-storage-vercel-blob",
+    "@openagentry/adapter-wiki-fs"
+  ],
+  "defaultEnv": "dev"
+}
